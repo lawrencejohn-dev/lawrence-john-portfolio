@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+bower_components/
+vendor/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+out/
+.vercel/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Temporary and tool files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+.cloud-attachments/
+.freebuff/
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
